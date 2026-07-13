@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Udit Mistry | Full-Stack Developer & Content Creator Portfolio</title>
+  <meta name="description" content="Portfolio of Udit Mistry - BCA final year student, Full-Stack Developer, and Video Editor. Showcasing responsive web apps, hackathons, and media creation.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader-overlay" id="preloader-overlay">
+    <div class="preloader-content">
+      <div class="preloader-logo">&lt;UditMistry<span class="logo-accent"> /&gt;</span></div>
+      <div class="preloader-bar-track">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-counter" id="preloader-counter">0%</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+
+  <!-- Custom Cursor Glow Light -->
+  <div class="cursor-glow-pointer" id="cursor-glow-pointer"></div>
+
+  <!-- Dynamic Particles Canvas -->
+  <canvas class="particles-canvas" id="particles-canvas"></canvas>
+
+  <!-- Floating Accent Color Customizer -->
+  <div class="theme-customizer" id="theme-customizer">
+    <button class="customizer-btn" id="customizer-btn" aria-label="Customize Colors">🎨</button>
+    <div class="customizer-panel" id="customizer-panel">
+      <span class="color-dot active" data-primary="#7c4dff" data-secondary="#00b0ff" style="background: linear-gradient(135deg, #7c4dff, #00b0ff);" title="Indigo Blue"></span>
+      <span class="color-dot" data-primary="#00e676" data-secondary="#00b0ff" style="background: linear-gradient(135deg, #00e676, #00b0ff);" title="Green Cyan"></span>
+      <span class="color-dot" data-primary="#ff9100" data-secondary="#ff3d00" style="background: linear-gradient(135deg, #ff9100, #ff3d00);" title="Orange Red"></span>
+      <span class="color-dot" data-primary="#ff007f" data-secondary="#7c4dff" style="background: linear-gradient(135deg, #ff007f, #7c4dff);" title="Pink Violet"></span>
+    </div>
+  </div>
+
+  <!-- Background Decorative Glows -->
+  <div class="glow-bg-container">
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+    <div class="glow-sphere sphere-3"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <span class="logo-accent">&lt;</span>UditMistry<span class="logo-accent"> /&gt;</span>
+    </div>
+    
+    <nav class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    
+    <div class="nav-cta">
+      <a href="mailto:uditmistryrajeshkumar@gmail.com" class="btn-primary btn-sm">Hire Me</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-grid">
+        <div class="hero-text-content">
+          <span class="badge-welcome">👋 Welcome to my Space</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Udit Mistry</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am a <span id="roles-typewriter" class="text-gradient-alt"></span><span class="cursor-blink">|</span>
+          </h2>
+          <p class="hero-desc">
+            A dynamic final-year B.C.A. student combining strong programming foundations with creative storytelling and video production expertise. Specializing in full-stack development, modern UI/UX design, and SEO-optimized digital media.
+          </p>
+          
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="mailto:uditmistryrajeshkumar@gmail.com" class="btn-secondary">Let's Talk</a>
+          </div>
+
+          <div class="social-pills">
+            <a href="https://github.com/MISTRYUDITRAJESHKUMAR" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub">
+              <span class="pill-icon">🐙</span> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/mistry-udit-rajeshkumar-1738a8385" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn">
+              <span class="pill-icon">💼</span> LinkedIn
+            </a>
+            <a href="https://www.youtube.com/@UDIT_MISTRY_R" target="_blank" rel="noopener noreferrer" class="social-pill" title="YouTube">
+              <span class="pill-icon">📹</span> YouTube
+            </a>
+            <a href="https://www.instagram.com/udit_mistry_r" target="_blank" rel="noopener noreferrer" class="social-pill" title="Instagram">
+              <span class="pill-icon">📸</span> Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Graphic Dashboard Mockup -->
+        <div class="hero-visual-card">
+          <div class="ide-frame">
+            <div class="ide-header">
+              <div class="mac-dot red"></div>
+              <div class="mac-dot yellow"></div>
+              <div class="mac-dot green"></div>
+              <span class="ide-title-text">developer_profile.js</span>
+            </div>
+            <div class="ide-body">
+              <pre class="code-editor"><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Udit Mistry"</span>,
+  education: <span class="code-string">"BCA (Final Year)"</span>,
+  location: <span class="code-string">"Gandhinagar, Gujarat"</span>,
+  skills: [
+    <span class="code-string">"Python"</span>, <span class="code-string">"JavaScript"</span>, <span class="code-string">"PHP"</span>,
+    <span class="code-string">"SQL"</span>, <span class="code-string">"UI/UX"</span>, <span class="code-string">"Video Editing"</span>
+  ],
+  passion: <span class="code-string">"Building interactive systems"</span>,
+  status: <span class="code-string">"Ready to create impact!"</span>
+};
+
+<span class="code-comment">// Output diagnostics</span>
+console.log(developer.status);</code></pre>
+            </div>
+          </div>
+          <!-- Mini Floating Stat Cards -->
+          <div class="stat-card card-projects">
+            <span class="stat-icon">🚀</span>
+            <div class="stat-info">
+              <span class="stat-num">8+</span>
+              <span class="stat-label">Web Projects</span>
+            </div>
+          </div>
+          <div class="stat-card card-experience">
+            <span class="stat-icon">🏆</span>
+            <div class="stat-info">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Hackathons</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section scroll-reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-card-desc">
+          <h3>Fusing Technology and Creativity</h3>
+          <p>
+            I am a Bachelor of Computer Applications (B.C.A.) student in my final year at Bholabhai Patel College of Computer Studies. My technical journey encompasses programming in Python, PHP, and JavaScript, paired with database design.
+          </p>
+          <p>
+            What makes me unique is my active engagement in digital media creation. As a content creator and video editor, I write detailed scripts, edit gameplay videos using CapCut and Adobe Premiere Pro, and deploy SEO strategies to grow active online communities.
+          </p>
+          <div class="soft-skills-grid">
+            <span class="tag-badge">💡 Problem Solving</span>
+            <span class="tag-badge">🗣️ Storytelling</span>
+            <span class="tag-badge">👥 Teamwork</span>
+            <span class="tag-badge">⚡ Adaptability</span>
+            <span class="tag-badge">🎯 Detail Oriented</span>
+            <span class="tag-badge">💪 Self-Motivated</span>
+          </div>
+        </div>
+        
+        <div class="about-stats-visual">
+          <div class="visual-stat-item">
+            <div class="visual-stat-heading">Coding Foundation</div>
+            <div class="visual-stat-line-wrapper">
+              <div class="visual-stat-line" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="visual-stat-item">
+            <div class="visual-stat-heading">Video Editing & Scripting</div>
+            <div class="visual-stat-line-wrapper">
+              <div class="visual-stat-line" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="visual-stat-item">
+            <div class="visual-stat-heading">UI/UX Layout Design</div>
+            <div class="visual-stat-line-wrapper">
+              <div class="visual-stat-line" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="visual-stat-item">
+            <div class="visual-stat-heading">SEO & Digital Marketing</div>
+            <div class="visual-stat-line-wrapper">
+              <div class="visual-stat-line" style="width: 75%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section scroll-reveal">
+      <h2 class="section-title">My Toolbox</h2>
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <span class="category-icon">💻</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="category-body">
+            <div class="skill-item">Python</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">PHP</div>
+            <div class="skill-item">HTML5 / CSS3</div>
+            <div class="skill-item">C Programming</div>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <span class="category-icon">🌐</span>
+            <h3>Web Dev</h3>
+          </div>
+          <div class="category-body">
+            <div class="skill-item">Responsive Web Design</div>
+            <div class="skill-item">REST API Integration</div>
+            <div class="skill-item">UI/UX Design Principles</div>
+            <div class="skill-item">SQL Databases</div>
+            <div class="skill-item">Firebase Integration</div>
+          </div>
+        </div>
+
+        <!-- Video & Media -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <span class="category-icon">🎬</span>
+            <h3>Media Editing</h3>
+          </div>
+          <div class="category-body">
+            <div class="skill-item">Video Production</div>
+            <div class="skill-item">CapCut (Advanced)</div>
+            <div class="skill-item">Adobe Premiere Pro</div>
+            <div class="skill-item">Script Writing & Storytelling</div>
+            <div class="skill-item">YouTube SEO Strategy</div>
+            <div class="skill-item">Thumbnail Design & Canva</div>
+          </div>
+        </div>
+
+        <!-- Tools & Interests -->
+        <div class="skill-category-card">
+          <div class="category-header">
+            <span class="category-icon">🛠️</span>
+            <h3>Tools & Tech</h3>
+          </div>
+          <div class="category-body">
+            <div class="skill-item">Git & GitHub</div>
+            <div class="skill-item">VS Code</div>
+            <div class="skill-item">ChatGPT & AI Tools</div>
+            <div class="skill-item">Cloud Computing</div>
+            <div class="skill-item">Emerging Tech</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Showcase (Content Creator Feature) -->
+    <section class="section media-suite scroll-reveal">
+      <div class="media-suite-grid">
+        <div class="media-suite-desc">
+          <span class="badge-highlight">YouTube & Media</span>
+          <h2>Digital Content Creation Suite</h2>
+          <p>
+            As the owner of the **UDIT MISTRY R** YouTube channel, I direct all aspects of content delivery. From drafting engaging audio-visual scripts to configuring complex timelines, editing audio soundscapes, and optimizing thumbnails for organic click-through rates.
+          </p>
+          <div class="suite-features">
+            <div class="feat-item">
+              <span class="feat-icon">🎞️</span>
+              <div>
+                <strong>Keyframe Animation</strong>
+                <span>Mastered dynamic keyframing in CapCut for motion assets.</span>
+              </div>
+            </div>
+            <div class="feat-item">
+              <span class="feat-icon">🎙️</span>
+              <div>
+                <strong>Audio Design</strong>
+                <span>Integrating narration tracks, ambient backdrops, and sound cues.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive Mock timeline UI display -->
+        <div class="media-preview-container">
+          <div class="preview-box">
+            <div class="preview-screen">
+              <div class="screen-overlay">
+                <span class="play-icon">▶</span>
+              </div>
+              <div class="screen-content">
+                <span class="screen-graphic">🎞️</span>
+                <span class="screen-sub">Story-driven Video Production Pipeline</span>
+              </div>
+            </div>
+            <div class="mini-timeline-bar">
+              <div class="bar-track">
+                <div class="bar-segment seg-green" style="width: 30%;" title="Intro Segment"></div>
+                <div class="bar-segment seg-blue" style="width: 45%;" title="B-roll & Keyframes"></div>
+                <div class="bar-segment seg-orange" style="width: 25%;" title="Outro CTA"></div>
+              </div>
+              <div class="bar-indicator">00:02:40</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section scroll-reveal">
+      <h2 class="section-title">Key Projects</h2>
+      <p class="section-desc">A selection of my engineering work focusing on responsive utilities, hardware-software integrations, and social platforms.</p>
+      
+      <!-- Modern Category Filter Tabs -->
+      <div class="projects-filter-wrapper">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="smart">Smart & Hardware</button>
+        <button class="filter-btn" data-filter="enterprise">Enterprise & ERP</button>
+      </div>
+      
+      <div class="projects-grid" id="projects-grid-container">
+        <!-- JS populated cards with grid -->
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section experience-section scroll-reveal">
+      <h2 class="section-title">Education & Milestones</h2>
+      <div class="timeline-container">
+        <!-- Education -->
+        <div class="timeline-item">
+          <div class="timeline-marker">🎓</div>
+          <div class="timeline-content">
+            <span class="timeline-date">Ongoing</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <h4 class="timeline-subtitle">Bholabhai Patel College of Computer Studies</h4>
+            <p>Developing solid theoretical and practical foundations in computing, database administration, and application scripting.</p>
+          </div>
+        </div>
+
+        <!-- Hackathons -->
+        <div class="timeline-item">
+          <div class="timeline-marker">🏆</div>
+          <div class="timeline-content">
+            <span class="timeline-date">Active Participant</span>
+            <h3>Hackathon Competitor</h3>
+            <h4 class="timeline-subtitle">Smart India Hackathon (SIH), IMPACTHON, & ODOO Gujarat</h4>
+            <p>Collaborating in agile teams to prototype solutions under restricted time constraints, refining coding standards, and presenting projects to evaluation panels.</p>
+          </div>
+        </div>
+
+        <!-- YouTube -->
+        <div class="timeline-item">
+          <div class="timeline-marker">📹</div>
+          <div class="timeline-content">
+            <span class="timeline-date">Ongoing Creator</span>
+            <h3>YouTube Content Producer</h3>
+            <h4 class="timeline-subtitle">UDIT MISTRY R</h4>
+            <p>Managing complete digital workflows: writing audio-visual scripts, recording capture assets, executing multi-track edits in CapCut, and running marketing SEO analytics.</p>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="timeline-item">
+          <div class="timeline-marker">📜</div>
+          <div class="timeline-content">
+            <span class="timeline-date">Certified</span>
+            <h3>Web Development Cohort - Live 1.0</h3>
+            <h4 class="timeline-subtitle">ChaiCode Certification</h4>
+            <p>Verified qualification in modern full-stack web architectures, API integrations, and styling paradigms.</p>
+            <a href="https://courses.chaicode.com/learn/certificate/11387415-214298" target="_blank" rel="noopener noreferrer" class="timeline-link">Verify Certificate 🔗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section scroll-reveal">
+      <div class="contact-card">
+        <h2 class="contact-heading">Get in Touch</h2>
+        <p class="contact-desc">Whether you have a development project, media collaboration, or job opportunity, my inbox is always open!</p>
+        
+        <div class="contact-methods">
+          <div class="contact-method-item">
+            <span class="contact-icon">📧</span>
+            <div class="contact-info">
+              <span class="contact-label">Email Me</span>
+              <a href="mailto:uditmistryrajeshkumar@gmail.com" class="contact-value">uditmistryrajeshkumar@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-method-item">
+            <span class="contact-icon">📞</span>
+            <div class="contact-info">
+              <span class="contact-label">Call / WhatsApp</span>
+              <span class="contact-value">+91 7874848643</span>
+            </div>
+          </div>
+          
+          <div class="contact-method-item">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Gandhinagar, Gujarat, India</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-footer-socials">
+          <a href="https://github.com/MISTRYUDITRAJESHKUMAR" target="_blank" rel="noopener noreferrer" class="social-circle-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/mistry-udit-rajeshkumar-1738a8385" target="_blank" rel="noopener noreferrer" class="social-circle-link">LinkedIn</a>
+          <a href="https://www.youtube.com/@UDIT_MISTRY_R" target="_blank" rel="noopener noreferrer" class="social-circle-link">YouTube</a>
+          <a href="https://www.instagram.com/udit_mistry_r" target="_blank" rel="noopener noreferrer" class="social-circle-link">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal" id="project-modal">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close Modal">&times;</button>
+      <div id="modal-dynamic-content">
+        <!-- Dynamic JS Content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Back to Top">↑</button>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <p>&copy; 2026 Udit Mistry. Designed for impact. All rights reserved.</p>
+  </footer>
+
+  <!-- Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
